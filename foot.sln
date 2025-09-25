@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolkit.Samples.StarterAssets", "Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj", "{34E9DE88-54FA-755C-2F99-39EE5577F41D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{5596BD41-2E0E-4F3B-12A8-19396069A08B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor", "Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj", "{BE201C57-3692-4BE5-1DD5-6A956B812F63}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34E9DE88-54FA-755C-2F99-39EE5577F41D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34E9DE88-54FA-755C-2F99-39EE5577F41D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34E9DE88-54FA-755C-2F99-39EE5577F41D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34E9DE88-54FA-755C-2F99-39EE5577F41D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5596BD41-2E0E-4F3B-12A8-19396069A08B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5596BD41-2E0E-4F3B-12A8-19396069A08B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5596BD41-2E0E-4F3B-12A8-19396069A08B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5596BD41-2E0E-4F3B-12A8-19396069A08B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE201C57-3692-4BE5-1DD5-6A956B812F63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE201C57-3692-4BE5-1DD5-6A956B812F63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE201C57-3692-4BE5-1DD5-6A956B812F63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE201C57-3692-4BE5-1DD5-6A956B812F63}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
